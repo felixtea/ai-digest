@@ -1,0 +1,221 @@
+{
+  "date_id": "2026-12-02",
+  "total_sources": 85,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "Agentic AI Generates 450% More Network Traffic Than Human Workers",
+          "zh": "智能体AI产生的网络流量比人类员工高出450%"
+        },
+        "tl_dr": {
+          "en": "As enterprises rush to deploy artificial intelligence and agentic AI, tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks performed by humans, placing severe strain on enterprise networks.",
+          "zh": "随着企业竞相部署人工智能和智能体AI，AI代理执行的任务产生的网络流量估计比人类执行的相同任务高出450%，给企业网络带来了沉重负担。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Enterprise networks are under severe strain due to the rapid deployment of artificial intelligence.",
+            "Agentic AI is a major source of demand on the network, adding significantly to the existing load.",
+            "Tasks conducted by AI agents generate an estimated 450% more network traffic compared to human workers."
+          ],
+          "zh": [
+            "由于人工智能的快速部署，企业网络正承受着严重的压力。",
+            "智能体AI是网络需求的主要来源，显着增加了现有的负载。",
+            "与人类员工相比，AI代理执行的任务估计会产生多出450%的网络流量。"
+          ]
+        },
+        "impact": {
+          "en": "The substantial increase in network traffic driven by agentic AI highlights the urgent need for enterprise network modernization as companies accelerate AI adoption.",
+          "zh": "随着企业加速采用人工智能，智能体AI驱动的网络流量的大幅增加凸显了企业网络现代化的紧迫需求。"
+        },
+        "source": "MIT Tech Review (AI)",
+        "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+      },
+      {
+        "title": {
+          "en": "Valve Cancels Steam Next Fest Due to Overwhelming Volume of AI-Generated Content",
+          "zh": "Valve 因海量 AI 生成内容取消 Steam 新品节"
+        },
+        "tl_dr": {
+          "en": "Valve canceled February's Steam Next Fest because its platform review process cannot keep up with a substantial increase in AI-aided game demos.",
+          "zh": "由于平台的审核流程无法跟上 AI 辅助游戏演示的大幅增长，Valve 取消了 2 月份的 Steam 新品节。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Valve canceled the February Steam Next Fest event.",
+            "The cancellation is driven by a glut of AI-aided game demos.",
+            "The platform's review process cannot keep up with the recent substantial increase in submitted games."
+          ],
+          "zh": [
+            "Valve 取消了 2 月份的 Steam 新品节活动。",
+            "取消原因为充斥着大量 AI 辅助的游戏演示。",
+            "该平台的审核流程无法跟上近期激增的游戏提交量。"
+          ]
+        },
+        "impact": {
+          "en": "This development highlights the operational bottlenecks traditional software distribution platforms face when managing the automated influx of AI-generated digital goods. It signals that digital storefronts may need to fundamentally restructure their review pipelines to cope with generative scale.",
+          "zh": "这一事件突显了传统软件分发平台在应对自动化生成的数字商品涌入时面临的运营瓶颈。这表明数字商店可能需要从根本上重组其审核流程，以应对生成式规模的挑战。"
+        },
+        "source": "Ars Technica",
+        "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+      },
+      {
+        "title": {
+          "en": "Google DeepMind Introduces CellGemma to Predict Cell Responses for Cancer Research",
+          "zh": "谷歌DeepMind推出CellGemma以预测细胞反应并加速癌症研究"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind has released CellGemma, an AI model designed to predict cell responses in order to accelerate cancer research.",
+          "zh": "谷歌DeepMind发布了旨在预测细胞反应的AI模型CellGemma，以加速癌症研究。"
+        },
+        "key_takeaways": {
+          "en": [
+            "CellGemma is developed by Google DeepMind.",
+            "The model focuses on predicting cell responses.",
+            "Its primary application is to help accelerate cancer research."
+          ],
+          "zh": [
+            "CellGemma由谷歌DeepMind开发。",
+            "该模型专注于预测细胞反应。",
+            "其主要应用是帮助加速癌症研究。"
+          ]
+        },
+        "impact": {
+          "en": "CellGemma provides the AI and life sciences industries with a specialized tool to model cellular behavior, supporting data-driven approaches in oncology.",
+          "zh": "CellGemma为AI和生命科学行业提供了一个专门的工具来模拟细胞行为，支持肿瘤学中的数据驱动方法。"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "zh": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      },
+      {
+        "title": {
+          "en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "zh": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      },
+      {
+        "title": {
+          "en": "How Canva Competes in the AI Era: Models, Evals & MCP",
+          "zh": "How Canva Competes in the AI Era: Models, Evals & MCP"
+        },
+        "source": "Latent Space",
+        "link": "https://latent.space/p/canva/"
+      },
+      {
+        "title": {
+          "en": "OpenAI and AWS expand partnership at re:Invent",
+          "zh": "OpenAI and AWS expand partnership at re:Invent"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/openai-aws-reinvent-2026"
+      },
+      {
+        "title": {
+          "en": "Introducing Gemini 4 Neon",
+          "zh": "Introducing Gemini 4 Neon"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "https://openai.com/index/openai-aws-reinvent-2026",
+    "https://openai.com/business/customer-stories/netomi-2026",
+    "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "https://huggingface.co/blog/allenai/molmoweb2",
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+    "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+    "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+    "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+    "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+    "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
+    "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+    "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+    "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+    "https://latent.space/p/canva/",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://www.oneusefulthing.org/p/the-overhang",
+    "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+    "https://simonwillison.net/2026/Dec/1/datasette-2/",
+    "https://simonwillison.net/2026/Dec/1/ty/",
+    "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+    "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+    "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+    "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+    "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
+    "https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+    "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+    "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+    "https://magazine.sebastianraschka.com/p/claude-watermarking",
+    "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
+    "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
+    "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
+    "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
+    "https://www.404media.co/dataset-farmers-market-bushwick/",
+    "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+    "https://www.404media.co/who-asked-for-this/",
+    "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+    "https://8e9f.github.io/amber_eye/",
+    "https://engineering.moab.com/posts/subminute-ci/",
+    "https://codeberg.org/ziglang/zig/pulls/37793"
+  ]
+}
