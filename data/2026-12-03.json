@@ -1,0 +1,198 @@
+{
+  "date_id": "2026-12-03",
+  "total_sources": 90,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "Agentic AI Generates 450% More Network Traffic Than Human Workers",
+          "zh": "智能代理生成的网络流量比人类员工高出450%"
+        },
+        "tl_dr": {
+          "en": "As companies deploy artificial intelligence, tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks performed by human workers, putting severe strain on enterprise networks.",
+          "zh": "随着企业部署人工智能，AI代理执行的任务所产生的网络流量估计比人类员工执行的相同任务高出450%，给企业网络带来了巨大压力。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Enterprise networks are under severe strain due to the rapid deployment of artificial intelligence.",
+            "Artificial intelligence is quickly becoming the biggest source of demand on enterprise networks.",
+            "Tasks conducted by AI agents generate an estimated 450% more network traffic compared to human workers."
+          ],
+          "zh": [
+            "由于人工智能的快速部署，企业网络正承受着严峻的压力。",
+            "人工智能正迅速成为企业网络需求的最大来源。",
+            "与人类员工相比，AI代理执行的任务估计会产生多出450%的网络流量。"
+          ]
+        },
+        "impact": {
+          "en": "The substantial increase in network demand driven by agentic AI highlights the urgent need for network modernization and advanced monitoring as enterprises adopt autonomous technologies.",
+          "zh": "由智能代理驱动的网络需求的大幅增长凸显了企业在采用自主技术时，对网络现代化和先进监控的迫切需求。"
+        },
+        "source": "MIT Tech Review (AI)",
+        "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+      },
+      {
+        "title": {
+          "en": "Google DeepMind Announces Gemini 4 Neon",
+          "zh": "谷歌深度思维发布 Gemini 4 Neon"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind has introduced a new model named Gemini 4 Neon.",
+          "zh": "谷歌深度思维推出了名为 Gemini 4 Neon 的新模型。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Google DeepMind introduced Gemini 4 Neon.",
+            "The announcement was published on the official Google DeepMind blog.",
+            "The product is titled Gemini 4 Neon."
+          ],
+          "zh": [
+            "谷歌深度思维推出了 Gemini 4 Neon。",
+            "该公告发布在谷歌深度思维官方博客上。",
+            "该产品名为 Gemini 4 Neon。"
+          ]
+        },
+        "impact": {
+          "en": "The release of Gemini 4 Neon represents the latest model iteration from Google DeepMind within their Gemini product line.",
+          "zh": "Gemini 4 Neon 的发布代表了谷歌深度思维在其 Gemini 产品线中的最新模型迭代。"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "How we measure alignment",
+          "zh": "How we measure alignment"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/how-we-measure-alignment"
+      },
+      {
+        "title": {
+          "en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "zh": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      },
+      {
+        "title": {
+          "en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "zh": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/business/customer-stories/intuit"
+      },
+      {
+        "title": {
+          "en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "zh": "CellGemma: Predicting cell responses to help accelerate cancer research"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      },
+      {
+        "title": {
+          "en": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "zh": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/how-we-measure-alignment",
+    "https://openai.com/business/customer-stories/intuit",
+    "https://openai.com/business/customer-stories/pillsbury",
+    "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "https://openai.com/business/customer-stories/leave-a-nest",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "https://huggingface.co/blog/allenai/molmo3",
+    "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "https://huggingface.co/blog/voice-code-bench",
+    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+    "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+    "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+    "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+    "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+    "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://www.oneusefulthing.org/p/the-overhang",
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+    "https://simonwillison.net/2026/Dec/2/datasette/",
+    "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+    "https://simonwillison.net/2026/Dec/1/datasette-2/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+    "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+    "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+    "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+    "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+    "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+    "https://magazine.sebastianraschka.com/p/claude-watermarking",
+    "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
+    "https://www.404media.co/podcast-government-malware-was-on-apples-app-store-for-months/",
+    "https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/",
+    "https://www.404media.co/challenging-might-be-an-understatement/",
+    "https://www.404media.co/graphic-designer-for-isis-sentenced-to-15-years-in-prison/",
+    "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
+    "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://openeurollm.eu/blog/prelude-announcement",
+    "https://nixos.org/blog/announcements/2026/nixos-2611/",
+    "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "https://arxiv.org/abs/2612.02471",
+    "https://arxiv.org/abs/2612.02533",
+    "https://arxiv.org/abs/2612.02538",
+    "https://arxiv.org/abs/2612.02543",
+    "https://arxiv.org/abs/2612.02621",
+    "https://arxiv.org/abs/2612.02466",
+    "https://arxiv.org/abs/2612.02673",
+    "https://arxiv.org/abs/2612.02814",
+    "https://arxiv.org/abs/2612.02821",
+    "https://arxiv.org/abs/2612.02824"
+  ]
+}
