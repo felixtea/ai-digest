@@ -1,0 +1,193 @@
+{
+  "date_id": "2026-12-04",
+  "total_sources": 85,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "Agentic AI Generates 450% More Network Traffic Than Human Workers",
+          "zh": "智能体AI产生的网络流量比人类员工高出450%"
+        },
+        "tl_dr": {
+          "en": "As enterprises rapidly deploy artificial intelligence and agentic AI, tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks performed by human workers, placing severe strain on enterprise networks.",
+          "zh": "随着企业快速部署人工智能和智能体AI，AI代理执行的任务产生的网络流量估计比人类员工完成相同任务高出450%，给企业网络带来了巨大压力。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Enterprise networks are experiencing severe strain due to the rapid deployment of artificial intelligence.",
+            "Agentic AI has become a primary source of new demand on corporate networks.",
+            "Tasks conducted by AI agents generate an estimated 450% more network traffic compared to human workers."
+          ],
+          "zh": [
+            "由于人工智能的快速部署，企业网络正承受着严峻的压力。",
+            "智能体AI已成为企业网络新需求的主要来源。",
+            "与人类员工相比，AI代理执行的任务估计会多产生450%的网络流量。"
+          ]
+        },
+        "impact": {
+          "en": "The substantial increase in data transmission driven by agentic AI forces organizations to modernize their enterprise networks to handle unprecedented demand loads.",
+          "zh": "由智能体AI驱动的数据传输的大幅增加，迫使组织对其企业网络进行现代化改造，以应对空前的高需求负载。"
+        },
+        "source": "MIT Tech Review (AI)",
+        "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+      },
+      {
+        "title": {
+          "en": "Senator Warren Seeks Justice Department Referral for Jensen Huang Over Congressional Testimony",
+          "zh": "参议员沃伦要求就国会证词将黄仁勋移交司法部审查"
+        },
+        "tl_dr": {
+          "en": "Senator Elizabeth Warren stated that NVIDIA CEO Jensen Huang lied to Congress and called for a potential criminal referral to the Justice Department.",
+          "zh": "参议员伊丽莎白·沃伦表示英伟达首席执行官黄仁勋对国会撒谎，并呼吁将其可能涉嫌犯罪的行为移交司法部。"
+        },
+        "key_takeaways": {
+          "en": [
+            "The statement was made by the top Democrat of the Senate Banking Committee.",
+            "The official called for possible criminal prosecution regarding Jensen Huang's testimony.",
+            "Discussions will be held with Senate colleagues concerning the referral to the Justice Department."
+          ],
+          "zh": [
+            "该言论由参议院银行委员会的资深民主党人发表。",
+            "该官员呼吁就黄仁勋的证词进行可能的刑事起诉。",
+            "将与参议院同僚就移交司法部一事进行讨论。"
+          ]
+        },
+        "impact": {
+          "en": "This development introduces potential regulatory and legal risks for leadership figures within major hardware providers underpinning the artificial intelligence sector.",
+          "zh": "这一进展为支撑人工智能行业的核心硬件供应商领导层带来了潜在的监管和法律风险。"
+        },
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "zh": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      },
+      {
+        "title": {
+          "en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "zh": "CellGemma: Predicting cell responses to help accelerate cancer research"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      },
+      {
+        "title": {
+          "en": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+          "zh": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+      },
+      {
+        "title": {
+          "en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "zh": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/allenai/molmo3"
+      },
+      {
+        "title": {
+          "en": "Voice Code Bench joins the Open ASR Leaderboard",
+          "zh": "Voice Code Bench joins the Open ASR Leaderboard"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/voice-code-bench"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/how-we-measure-alignment",
+    "https://openai.com/business/customer-stories/intuit",
+    "https://openai.com/business/customer-stories/pillsbury",
+    "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "https://openai.com/business/customer-stories/leave-a-nest",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "https://huggingface.co/blog/qwen4",
+    "https://huggingface.co/blog/allenai/molmo3",
+    "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "https://huggingface.co/blog/voice-code-bench",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+    "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+    "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+    "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+    "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+    "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+    "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://www.oneusefulthing.org/p/the-overhang",
+    "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+    "https://simonwillison.net/2026/Dec/2/datasette/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+    "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+    "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+    "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+    "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+    "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+    "https://magazine.sebastianraschka.com/p/claude-watermarking",
+    "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
+    "https://www.404media.co/podcast-government-malware-was-on-apples-app-store-for-months/",
+    "https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/",
+    "https://www.404media.co/challenging-might-be-an-understatement/",
+    "https://www.404media.co/graphic-designer-for-isis-sentenced-to-15-years-in-prison/",
+    "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
+    "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "https://tornikeo.com/avoiding-embarrassment/",
+    "https://drawsolve.com/blog/building-with-ai",
+    "https://arxiv.org/abs/2612.04372",
+    "https://arxiv.org/abs/2612.04420",
+    "https://arxiv.org/abs/2612.04441",
+    "https://arxiv.org/abs/2612.04464",
+    "https://arxiv.org/abs/2612.04470"
+  ]
+}
