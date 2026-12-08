@@ -1,0 +1,188 @@
+{
+  "date_id": "2026-12-08",
+  "total_sources": 80,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "Ash: A Compact Physical AI Model Designed for Edge Deployment",
+          "zh": "Ash：一款专为边缘部署打造的紧凑型物理人工智能模型"
+        },
+        "tl_dr": {
+          "en": "Hugging Face published a blog post detailing Ash, a physical AI model built for the edge by Multiverse Computing CAI.",
+          "zh": "Hugging Face 发布了一篇博客文章，详细介绍了由 Multiverse Computing CAI 构建的面向边缘的物理人工智能模型 Ash。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Ash is presented as a leading physical AI model.",
+            "The model is specifically built for edge computing environments.",
+            "The release and documentation are hosted on the Hugging Face platform."
+          ],
+          "zh": [
+            "Ash 被介绍为领先的物理人工智能模型。",
+            "该模型专门为边缘计算环境构建。",
+            "发布内容与相关文档托管在 Hugging Face 平台上。"
+          ]
+        },
+        "impact": {
+          "en": "The introduction of compact physical AI models for the edge highlights ongoing development in deploying machine learning capabilities directly onto local hardware devices.",
+          "zh": "面向边缘的紧凑型物理人工智能模型的推出，凸显了直接在本地硬件设备上部署机器学习能力的持续发展。"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      },
+      {
+        "title": {
+          "en": "Google DeepMind Releases CellGemma for Cancer Research",
+          "zh": "谷歌深度思维发布用于癌症研究的CellGemma模型"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind has introduced CellGemma, a new tool designed to predict cell responses in order to accelerate cancer research.",
+          "zh": "谷歌深度思维推出了旨在预测细胞反应以加速癌症研究的新工具CellGemma。"
+        },
+        "key_takeaways": {
+          "en": [
+            "CellGemma is developed by Google DeepMind.",
+            "The tool is designed for predicting cell responses.",
+            "It aims to help accelerate cancer research."
+          ],
+          "zh": [
+            "CellGemma由谷歌深度思维开发。",
+            "该工具专为预测细胞反应而设计。",
+            "其旨在帮助加速癌症研究。"
+          ]
+        },
+        "impact": {
+          "en": "Predictive models like CellGemma provide computational tools that may help researchers analyze complex cellular behaviors in cancer studies.",
+          "zh": "像CellGemma这样的预测模型提供了计算工具，可能有助于研究人员在癌症研究中分析复杂的细胞行为。"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "zh": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/qwen4"
+      },
+      {
+        "title": {
+          "en": "Expanding AI access for California’s public servants",
+          "zh": "Expanding AI access for California’s public servants"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/expanding-ai-access-california-government"
+      },
+      {
+        "title": {
+          "en": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "zh": "Accurate scientific data curation and citation verification with Google Antigravity"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      },
+      {
+        "title": {
+          "en": "Introducing Gemini 4 Neon",
+          "zh": "Introducing Gemini 4 Neon"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+      },
+      {
+        "title": {
+          "en": "Post-quantum SSH on the Hub",
+          "zh": "Post-quantum SSH on the Hub"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/ssh-post-quantum"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "https://openai.com/index/expanding-ai-access-california-government",
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "https://openai.com/index/how-we-measure-alignment",
+    "https://openai.com/business/customer-stories/intuit",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "https://huggingface.co/blog/ssh-post-quantum",
+    "https://huggingface.co/blog/harness-adapters-for-all",
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "https://huggingface.co/blog/qwen4",
+    "https://huggingface.co/blog/allenai/molmo3",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+    "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+    "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+    "https://latent.space/p/multiply/",
+    "https://latent.space/p/aisys/",
+    "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+    "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://www.oneusefulthing.org/p/the-overhang",
+    "https://simonwillison.net/2026/Dec/7/llm/",
+    "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+    "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/rsis-human-factors",
+    "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+    "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+    "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+    "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+    "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+    "https://magazine.sebastianraschka.com/p/claude-watermarking",
+    "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+    "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+    "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "https://www.404media.co/war-thunder-shutting-down/",
+    "https://www.404media.co/do-you-hear-what-i-hear/",
+    "https://www.404media.co/podcast-meta-muse-vanniall/",
+    "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
+    "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/",
+    "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://news.ycombinator.com/item?id=50798828",
+    "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "https://mrbruh.com/zoom/",
+    "https://news.ycombinator.com/item?id=50797973"
+  ]
+}
