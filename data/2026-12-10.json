@@ -1,0 +1,231 @@
+{
+  "date_id": "2026-12-10",
+  "total_sources": 95,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "OpenAI Details Use of Codex for Vulnerability Response and Risk Assessment",
+          "zh": "OpenAI详述使用Codex进行漏洞响应与风险评估"
+        },
+        "tl_dr": {
+          "en": "OpenAI published details on utilizing Codex to coordinate vulnerability responses, evaluate software risks, and test defenses prior to patch deployment.",
+          "zh": "OpenAI公布了利用Codex协调漏洞响应、评估软件风险并在补丁部署前测试防御的详细信息。"
+        },
+        "key_takeaways": {
+          "en": [
+            "OpenAI employs Codex to coordinate vulnerability responses.",
+            "The approach assesses risks across various software products.",
+            "Codex is used to test defenses before patches are publicly available."
+          ],
+          "zh": [
+            "OpenAI采用Codex来协调漏洞响应工作。",
+            "该方法可跨多个软件产品评估风险。",
+            "在补丁公开发布之前，利用Codex测试防御措施。"
+          ]
+        },
+        "impact": {
+          "en": "This demonstrates the application of code-generation models in cybersecurity operations, specifically for pre-patch defense testing and risk coordination.",
+          "zh": "这展示了代码生成模型在网络安全运营中的应用，特别是针对补丁发布前的防御测试与风险协调。"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/vulnerability-response-with-ai"
+      },
+      {
+        "title": {
+          "en": "Google DeepMind Releases Nano Banana 3 with Focus on Image Editability",
+          "zh": "谷歌深度思维发布聚焦图像可编辑性的 Nano Banana 3"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind has launched Nano Banana 3, providing state-of-the-art image generation models with advanced creative control and editability features.",
+          "zh": "谷歌深度思维推出了 Nano Banana 3，为最先进的图像生成模型提供了高级的创意控制和可编辑性功能。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Google DeepMind released Nano Banana 3 on December 8, 2026.",
+            "The release represents the annual refresh of Google's state-of-the-art image generation model.",
+            "Nano Banana 3 introduces precise creative control and enhanced image editability features."
+          ],
+          "zh": [
+            "谷歌深度思维于2026年12月8日发布了 Nano Banana 3。",
+            "该发布代表了谷歌最先进图像生成模型的年度更新。",
+            "Nano Banana 3 引入了精准的创意控制和增强的图像可编辑性功能。"
+          ]
+        },
+        "impact": {
+          "en": "The release reflects ongoing industry progress toward integrating precise editing capabilities into generative image models, narrowing the gap with traditional editing software.",
+          "zh": "此次发布反映了行业在将精准编辑功能整合到生成式图像模型方面持续取得的进展，进一步缩小了与传统编辑软件的差距。"
+        },
+        "source": "Latent Space",
+        "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/"
+      },
+      {
+        "title": {
+          "en": "Financing Platform Fundwell Struggles to Scale Due to Cumbersome Onboarding",
+          "zh": "融资平台 Fundwell 因繁琐的入驻流程而难以实现规模化"
+        },
+        "tl_dr": {
+          "en": "Financing platform Fundwell faced scaling challenges as new applicants abandoned the cumbersome document upload process.",
+          "zh": "由于新申请人放弃了繁琐的文件上传流程，融资平台 Fundwell 面临着规模化挑战。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Fundwell aimed to build a full suite of digital and financial tools beyond simple lending.",
+            "The organization struggled to scale its operations effectively.",
+            "New applicants were required to go through a cumbersome document-uploading process, causing high abandonment rates."
+          ],
+          "zh": [
+            "Fundwell 旨在构建除简单借贷之外的全套数字和金融工具。",
+            "该机构在有效扩大运营规模方面遇到了困难。",
+            "新申请人必须经历繁琐的文件上传流程，导致很高的放弃率。"
+          ]
+        },
+        "impact": {
+          "en": "Friction in digital onboarding directly hinders user acquisition and platform growth, illustrating the operational bottlenecks automated tools aim to resolve.",
+          "zh": "数字入驻过程中的摩擦直接阻碍了用户获取和平台增长，这说明了自动化工具旨在解决的运营瓶颈。"
+        },
+        "source": "MIT Tech Review",
+        "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+          "zh": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+      },
+      {
+        "title": {
+          "en": "How Web Time Travel Helps Post-Train Models in Forecasting",
+          "zh": "How Web Time Travel Helps Post-Train Models in Forecasting"
+        },
+        "source": "Latent Space",
+        "link": "https://latent.space/p/time-travel/"
+      },
+      {
+        "title": {
+          "en": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "zh": "How Mazda and OpenAI are rethinking automotive design with Astra"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      },
+      {
+        "title": {
+          "en": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "zh": "Perplexity builds and secures AI search with Codex and Daybreak"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+      },
+      {
+        "title": {
+          "en": "Finding faster quantum algorithms with agents and formal verification",
+          "zh": "Finding faster quantum algorithms with agents and formal verification"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "https://openai.com/index/vulnerability-response-with-ai",
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "https://huggingface.co/blog/qvac/transcribepsy2",
+    "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "https://huggingface.co/blog/recall-eval",
+    "https://huggingface.co/blog/allenai/specter3",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+    "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+    "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+    "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+    "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+    "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+    "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+    "https://latent.space/p/apify/",
+    "https://latent.space/p/time-travel/",
+    "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://www.oneusefulthing.org/p/the-overhang",
+    "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+    "https://simonwillison.net/2026/Dec/10/donate/",
+    "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+    "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/rsis-human-factors",
+    "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+    "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+    "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+    "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+    "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+    "https://magazine.sebastianraschka.com/p/claude-watermarking",
+    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+    "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+    "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+    "https://www.404media.co/air-force-ai-presentation/",
+    "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
+    "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
+    "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
+    "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://maccus.fr/en/theta-danish-social-network/",
+    "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+    "https://github.com/tiann/iDroid",
+    "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+    "https://arxiv.org/abs/2612.13797",
+    "https://arxiv.org/abs/2612.13798",
+    "https://arxiv.org/abs/2612.13814",
+    "https://arxiv.org/abs/2612.13878",
+    "https://arxiv.org/abs/2612.13894",
+    "https://arxiv.org/abs/2612.13750",
+    "https://arxiv.org/abs/2612.13754",
+    "https://arxiv.org/abs/2612.13755",
+    "https://arxiv.org/abs/2612.13756",
+    "https://arxiv.org/abs/2612.13889"
+  ]
+}
