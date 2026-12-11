@@ -1,0 +1,198 @@
+{
+  "date_id": "2026-12-11",
+  "total_sources": 90,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "NVIDIA Shares Open Data Behind Nemotron Models",
+          "zh": "英伟达公开 Nemotron 模型背后的开源数据"
+        },
+        "tl_dr": {
+          "en": "Hugging Face published documentation detailing the open data used behind NVIDIA's Nemotron models.",
+          "zh": "Hugging Face 发布了详细文档，披露了英伟达 Nemotron 模型背后的开源数据集。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Hugging Face released a technical blog post detailing the open data behind Nemotron models.",
+            "The documentation focuses on the datasets utilized in the development of NVIDIA's Nemotron series.",
+            "The publication provides insight into the underlying training resources for these models."
+          ],
+          "zh": [
+            "Hugging Face 发布了一篇技术博客，详细介绍了 Nemotron 模型背后的开源数据。",
+            "该文档重点关注英伟达 Nemotron 系列开发过程中使用的数据集。",
+            "此次发布为这些模型的底层训练资源提供了参考。"
+          ]
+        },
+        "impact": {
+          "en": "Access to open data details supports greater transparency and reproducibility in open-weights model training.",
+          "zh": "获取开源数据详情有助于提高开源权重模型训练的透明度和可复现性。"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+      },
+      {
+        "title": {
+          "en": "ChEBI2Logic Automates Chemical Classification Translation",
+          "zh": "ChEBI2Logic 实现化学分类转换的自动化"
+        },
+        "tl_dr": {
+          "en": "Researchers introduced ChEBI2Logic, a pipeline designed to automatically translate natural language definitions of chemical classes in ChEBI into formal logic.",
+          "zh": "研究人员推出了 ChEBI2Logic 流水线，旨在将 ChEBI 中化学类别的自然语言定义自动转换为形式逻辑。"
+        },
+        "key_takeaways": {
+          "en": [
+            "ChEBI2Logic addresses the scalability challenge of manually extending chemical ontologies like ChEBI to new molecules.",
+            "The pipeline translates natural language definitions of chemical classes into formal logic.",
+            "The resulting formal logic is applied for rule-based and explainable chemical classification."
+          ],
+          "zh": [
+            "ChEBI2Logic 解决了将 ChEBI 等化学本体论手动扩展至新分子的可扩展性挑战。",
+            "该流水线将化学类别的自然语言定义转换为形式逻辑。",
+            "生成的形式逻辑被应用于基于规则且可解释的化学分类中。"
+          ]
+        },
+        "impact": {
+          "en": "Automating the translation of chemical ontologies into formal logic reduces manual curation bottlenecks in bioinformatics and improves the scalability of rule-based classification systems.",
+          "zh": "将化学本体论转换为形式逻辑的自动化过程减少了生物信息学中的人工策展瓶颈，并提高了基于规则的分类系统的可扩展性。"
+        },
+        "source": "arXiv CS.AI",
+        "link": "https://arxiv.org/abs/2612.15625"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "zh": "AlphaFold Kinome: Mapping the internal wiring of the cell"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      },
+      {
+        "title": {
+          "en": "Nano Banana 3 brings precise creative control to your images",
+          "zh": "Nano Banana 3 brings precise creative control to your images"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+      },
+      {
+        "title": {
+          "en": "Management consulting is not a thin wrapper on intelligence",
+          "zh": "Management consulting is not a thin wrapper on intelligence"
+        },
+        "source": "AI Snake Oil",
+        "link": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin"
+      },
+      {
+        "title": {
+          "en": "Open-source AI without Jensen",
+          "zh": "Open-source AI without Jensen"
+        },
+        "source": "Interconnects",
+        "link": "https://www.interconnects.ai/p/open-source-ai-without-jensen"
+      },
+      {
+        "title": {
+          "en": "Investing in San Francisco",
+          "zh": "Investing in San Francisco"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/investing-in-san-francisco-housing"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/investing-in-san-francisco-housing",
+    "https://openai.com/index/honoring-human-rights-defenders",
+    "https://openai.com/policies/au-privacy-information",
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "https://huggingface.co/blog/hf-s3ream",
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "https://huggingface.co/blog/qvac/transcribepsy2",
+    "https://huggingface.co/blog/phonon-15-languages",
+    "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+    "https://latent.space/p/lovable/",
+    "https://latent.space/p/decision-models-security/",
+    "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+    "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+    "https://latent.space/p/apify/",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://www.oneusefulthing.org/p/the-overhang",
+    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+    "https://simonwillison.net/2026/Dec/10/donate/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/rsis-human-factors",
+    "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+    "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+    "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+    "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+    "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+    "https://magazine.sebastianraschka.com/p/claude-watermarking",
+    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+    "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+    "https://www.404media.co/perfect-intelligent-media/",
+    "https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/",
+    "https://www.404media.co/data-center-country/",
+    "https://www.404media.co/emoticon-study-kaomojis/",
+    "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+    "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+    "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "https://arxiv.org/abs/2612.15599",
+    "https://arxiv.org/abs/2612.15625",
+    "https://arxiv.org/abs/2612.15631",
+    "https://arxiv.org/abs/2612.15677",
+    "https://arxiv.org/abs/2612.15697",
+    "https://arxiv.org/abs/2612.15506",
+    "https://arxiv.org/abs/2612.15508",
+    "https://arxiv.org/abs/2612.15511",
+    "https://arxiv.org/abs/2612.15514",
+    "https://arxiv.org/abs/2612.15517"
+  ]
+}
