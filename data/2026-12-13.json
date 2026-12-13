@@ -1,0 +1,221 @@
+{
+  "date_id": "2026-12-13",
+  "total_sources": 85,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "OpenAI Releases Flagship Model GPT-6.3 Astra",
+          "zh": "OpenAI 发布旗舰模型 GPT-6.3 Astra"
+        },
+        "tl_dr": {
+          "en": "OpenAI has introduced its new flagship model, GPT-6.3 Astra, aimed at difficult workloads.",
+          "zh": "OpenAI 推出了其旨在处理高难度工作负载的新旗舰模型 GPT-6.3 Astra。"
+        },
+        "key_takeaways": {
+          "en": [
+            "GPT-6.3 Astra is positioned as OpenAI's new flagship model for demanding tasks.",
+            "It scores higher on Terminal-Bench 4.1 than Gemini 4 Neon and Claude Fable 5.2.",
+            "The model operates at one-tenth of Claude Fable 5.2's cost per task."
+          ],
+          "zh": [
+            "GPT-6.3 Astra 被定位为 OpenAI 用于处理高难度任务的新旗舰模型。",
+            "其在 Terminal-Bench 4.1 上的得分高于 Gemini 4 Neon 和 Claude Fable 5.2。",
+            "该模型的每任务成本仅为 Claude Fable 5.2 的十分之一。"
+          ]
+        },
+        "impact": {
+          "en": "The release shifts competitive performance and cost dynamics among major frontier AI model providers.",
+          "zh": "此次发布改变了主要前沿人工智能模型供应商之间的竞争性能和成本格局。"
+        },
+        "source": "Simon Willison",
+        "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+      },
+      {
+        "title": {
+          "en": "Google DeepMind Releases AlphaFold Kinome to Map Cell Signaling Structures",
+          "zh": "谷歌DeepMind发布AlphaFold Kinome以绘制细胞信号传导结构"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind has introduced AlphaFold Kinome, a tool using 3D protein structures to map cell signaling mechanisms across six species.",
+          "zh": "谷歌DeepMind推出了AlphaFold Kinome，这是一个利用3D蛋白质结构来绘制六个物种细胞信号传导机制的工具。"
+        },
+        "key_takeaways": {
+          "en": [
+            "AlphaFold Kinome utilizes 3D protein structures.",
+            "The tool maps how cells send signals.",
+            "Research covers data across six species."
+          ],
+          "zh": [
+            "AlphaFold Kinome利用了3D蛋白质结构。",
+            "该工具用于绘制细胞发送信号的方式。",
+            "研究涵盖了六个物种的数据。"
+          ]
+        },
+        "impact": {
+          "en": "This development provides structural biology researchers with advanced AI tooling to better understand cellular internal wiring and signaling pathways. It expands the practical utility of protein structure prediction in cross-species biological analysis.",
+          "zh": "这一进展为结构生物学研究人员提供了先进的AI工具，以更好地理解细胞内部布线和信号传导途径。它扩展了蛋白质结构预测在跨物种生物学分析中的实际应用效能。"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      },
+      {
+        "title": {
+          "en": "Google DeepMind Introduces CANOS-PST and CANOS-Switch to Alleviate Grid Congestion",
+          "zh": "谷歌DeepMind推出CANOS-PST与CANOS-Switch以缓解电网拥堵"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind has released CANOS-PST and CANOS-Switch to help grid operators relieve power grid congestion in milliseconds.",
+          "zh": "谷歌DeepMind发布了CANOS-PST和CANOS-Switch，以帮助电网运营商在毫秒内缓解电网拥堵。"
+        },
+        "key_takeaways": {
+          "en": [
+            "CANOS-PST and CANOS-Switch are designed for power grid operators.",
+            "The tools are capable of relieving power grid congestion in milliseconds.",
+            "The technology was developed by Google DeepMind."
+          ],
+          "zh": [
+            "CANOS-PST和CANOS-Switch旨在服务于电网运营商。",
+            "这些工具能够在毫秒内缓解电网拥堵。",
+            "该技术由谷歌DeepMind开发。"
+          ]
+        },
+        "impact": {
+          "en": "These tools provide rapid computational intervention for physical power infrastructure, demonstrating the application of AI algorithms to real-time grid management.",
+          "zh": "这些工具为实体电力基础设施提供了快速的计算干预，展示了人工智能算法在实时电网管理中的应用。"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "The Open Data Behind Nemotron Models",
+          "zh": "The Open Data Behind Nemotron Models"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+      },
+      {
+        "title": {
+          "en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "zh": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      {
+        "title": {
+          "en": "Accurate, robust transcription for real-world audio",
+          "zh": "Accurate, robust transcription for real-world audio"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+      },
+      {
+        "title": {
+          "en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "zh": "CellGemma: Predicting cell responses to help accelerate cancer research"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      },
+      {
+        "title": {
+          "en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "zh": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/hf-s3ream"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://openai.com/index/investing-in-san-francisco-housing",
+    "https://openai.com/index/honoring-human-rights-defenders",
+    "https://openai.com/policies/au-privacy-information",
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "https://huggingface.co/blog/training-swarms-part-2",
+    "https://huggingface.co/blog/hf-s3ream",
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "https://huggingface.co/blog/qvac/transcribepsy2",
+    "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+    "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+    "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+    "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+    "https://latent.space/p/lovable/",
+    "https://latent.space/p/decision-models-security/",
+    "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://www.oneusefulthing.org/p/the-overhang",
+    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+    "https://www.interconnects.ai/p/rsis-human-factors",
+    "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+    "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+    "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+    "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+    "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+    "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+    "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/",
+    "https://www.404media.co/nothing-burgers-on-the-menu/",
+    "https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/",
+    "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
+    "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+    "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://safe-c-project.github.io/",
+    "https://news.ycombinator.com/item?id=50872798",
+    "https://science.caseyhandmer.com/alzheimers/",
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "https://math.mit.edu/~drew/erh/"
+  ]
+}
