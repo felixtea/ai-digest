@@ -1,0 +1,221 @@
+{
+  "date_id": "2026-12-17",
+  "total_sources": 85,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "Google Launches Titanium, Its First Dedicated Frontier Cyber Model",
+          "zh": "谷歌发布首款专用前沿网络安全模型Titanium"
+        },
+        "tl_dr": {
+          "en": "Google has launched Titanium, its first dedicated frontier cyber model, which has been utilized by researchers to uncover zero-day vulnerabilities in critical systems.",
+          "zh": "谷歌推出了其首款专用前沿网络安全模型Titanium，研究人员已利用该模型发现了关键系统中的零日漏洞。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Titanium is Google's first dedicated frontier cyber model.",
+            "The model possesses significant cyber capabilities.",
+            "Researchers used Titanium to help uncover zero-day vulnerabilities in critical systems."
+          ],
+          "zh": [
+            "Titanium是谷歌首款专用的前沿网络安全模型。",
+            "该模型具备强大的网络能力。",
+            "研究人员利用Titanium帮助揭示了关键系统中的零日漏洞。"
+          ]
+        },
+        "impact": {
+          "en": "The introduction of dedicated frontier cyber models like Titanium indicates a strategic shift toward applying advanced AI specifically for vulnerability discovery and system defense in critical infrastructure.",
+          "zh": "推出Titanium等专用前沿网络安全模型表明，人工智能的应用正战略性地向针对关键基础设施的漏洞发现和系统防御倾斜。"
+        },
+        "source": "TechCrunch (AI)",
+        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+      },
+      {
+        "title": {
+          "en": "Robots Excel at Planning but Struggle with Physical Execution, Says MIT Tech Review",
+          "zh": "麻省理工科技评论：机器人擅长规划但难以实现物理执行"
+        },
+        "tl_dr": {
+          "en": "Current robots possess strong planning capabilities but fail to execute physical tasks reliably or quickly enough.",
+          "zh": "当前的机器人具备强大的规划能力，但在可靠或快速执行物理任务方面却告失败。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Robots excel at high-level planning and semantic understanding.",
+            "They currently fail to execute plans reliably or fast enough.",
+            "Internet data, videos, or semantic understanding cannot solve physical execution issues."
+          ],
+          "zh": [
+            "机器人擅长高级规划和语义理解。",
+            "它们目前无法以足够可靠或快速的方式执行计划。",
+            "互联网数据、视频或语义理解无法解决物理执行问题。"
+          ]
+        },
+        "impact": {
+          "en": "This highlights a fundamental hardware and execution bottleneck in robotics, showing that digital data alone cannot bridge the gap to physical actuation.",
+          "zh": "这突显了机器人技术中根本性的硬件与执行瓶颈，表明仅靠数字数据无法弥合通往物理驱动的差距。"
+        },
+        "source": "MIT Tech Review (AI)",
+        "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+      },
+      {
+        "title": {
+          "en": "Google DeepMind Announces Lyria 4 for Music Co-Production",
+          "zh": "谷歌DeepMind发布Lyria 4音乐模型以支持音乐共创"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind introduced Lyria 4, designed to evolve music generation into co-production.",
+          "zh": "谷歌DeepMind推出了Lyria 4，旨在将音乐生成演进为音乐共创。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Lyria 4 is developed by Google DeepMind.",
+            "The system focuses on music generation.",
+            "Lyria 4 evolves music generation into co-production."
+          ],
+          "zh": [
+            "Lyria 4由谷歌DeepMind开发。",
+            "该系统专注于音乐生成。",
+            "Lyria 4将音乐生成演进为音乐共创。"
+          ]
+        },
+        "impact": {
+          "en": "This development advances generative audio capabilities, potentially altering workflow integration between AI and human musicians.",
+          "zh": "这一进展推进了生成式音频能力，并可能改变人工智能与人类音乐人之间的工作流程整合。"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "Hugging Face Memo Series",
+          "zh": "Hugging Face Memo Series"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+      },
+      {
+        "title": {
+          "en": "Can AI help build a healthier future?",
+          "zh": "Can AI help build a healthier future?"
+        },
+        "source": "Microsoft Research",
+        "link": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/"
+      },
+      {
+        "title": {
+          "en": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "zh": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest"
+        },
+        "source": "Latent Space",
+        "link": "https://latent.space/p/harbor/"
+      },
+      {
+        "title": {
+          "en": "How Deutsche Telekom turns conversation into connection",
+          "zh": "How Deutsche Telekom turns conversation into connection"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      },
+      {
+        "title": {
+          "en": "How Gemini 4 is helping scientists accelerate their research",
+          "zh": "How Gemini 4 is helping scientists accelerate their research"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "https://openai.com/index/dynamic-weird-machine-programming",
+    "https://openai.com/index/the-judgement-bubble",
+    "https://openai.com/index/enterprise-ai-in-2027",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "https://huggingface.co/blog/tokenizers-v1-release",
+    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://latent.space/p/dyno/",
+    "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+    "https://latent.space/p/harbor/",
+    "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://www.oneusefulthing.org/p/the-overhang",
+    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+    "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+    "https://simonwillison.net/2026/Dec/16/datasette/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+    "https://www.interconnects.ai/p/rsis-human-factors",
+    "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+    "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+    "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+    "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+    "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+    "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "https://www.404media.co/take-a-picture-it-lasts-longer/",
+    "https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/",
+    "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+    "https://www.404media.co/just-because-cops-explain-why-they-searched-thousands-of-flock-cameras/",
+    "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+    "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://news.ycombinator.com/item?id=50927980",
+    "https://annas-archive.gl/",
+    "https://www.ownyourphone.org/",
+    "https://seclists.org/oss-sec/2026/q4/1214",
+    "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "https://arxiv.org/abs/2612.22966",
+    "https://arxiv.org/abs/2612.22969",
+    "https://arxiv.org/abs/2612.22981",
+    "https://arxiv.org/abs/2612.22994",
+    "https://arxiv.org/abs/2612.22997"
+  ]
+}
