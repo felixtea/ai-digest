@@ -1,0 +1,226 @@
+{
+  "date_id": "2026-12-18",
+  "total_sources": 90,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "Google DeepMind Announces Lyria 4 for Music Co-Production",
+          "zh": "谷歌DeepMind发布Lyria 4以推进音乐共同创作"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind has introduced Lyria 4, designed to evolve music generation into a co-production process.",
+          "zh": "谷歌DeepMind推出了Lyria 4，旨在将音乐生成演进为共同创作过程。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Google DeepMind released Lyria 4.",
+            "The system focuses on evolving music generation into co-production.",
+            "Details were published on the official Google DeepMind blog."
+          ],
+          "zh": [
+            "谷歌DeepMind发布了Lyria 4。",
+            "该系统专注于将音乐生成演进为共同创作。",
+            "相关细节已在谷歌DeepMind官方博客上发布。"
+          ]
+        },
+        "impact": {
+          "en": "This development shifts AI music models from standalone generators to interactive co-production tools, altering creative workflows in audio production.",
+          "zh": "这一进展将人工智能音乐模型从独立的生成器转变为交互式共同创作工具，从而改变音频制作的创意工作流程。"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      },
+      {
+        "title": {
+          "en": "Balancing Data Accessibility and Security in the AI Era",
+          "zh": "在人工智能时代平衡数据可访问性与安全性"
+        },
+        "tl_dr": {
+          "en": "Organizations expanding their use of AI face the fundamental challenge of making more data accessible without increasing the risk of exposing sensitive information.",
+          "zh": "扩大人工智能应用规模的组织面临着一个根本性挑战，即如何在不增加敏感信息泄露风险的情况下使更多数据可访问。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Artificial intelligence promises to help enterprises extract new value from data by accelerating analytics and training more capable models.",
+            "Organizations are expanding their use of AI alongside looming post-quantum cryptography mandates.",
+            "A fundamental challenge is balancing increased data accessibility with the risk of exposing sensitive information."
+          ],
+          "zh": [
+            "人工智能有望通过加速分析和训练更具能力模型来帮助企业从数据中提取新价值。",
+            "组织在扩大人工智能使用的同时，也面临着即将到来的后量子密码学指令。",
+            "一个根本性挑战是如何在增加数据可访问性与暴露敏感信息的风险之间取得平衡。"
+          ]
+        },
+        "impact": {
+          "en": "Resolving the tension between data accessibility and security is critical for enterprises aiming to deploy AI safely while complying with evolving cryptographic standards.",
+          "zh": "解决数据可访问性与安全性之间的紧张关系，对于旨在安全部署人工智能并符合不断演进的密码学标准的企业至关重要。"
+        },
+        "source": "MIT Tech Review",
+        "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+      },
+      {
+        "title": {
+          "en": "AWS Previews Amazon Aurora PostgreSQL Integration with S3 Tables",
+          "zh": "AWS推出Amazon Aurora PostgreSQL与S3 Tables集成预览版"
+        },
+        "tl_dr": {
+          "en": "AWS has introduced a fully managed preview integration that continuously replicates data from Amazon Aurora PostgreSQL to Amazon S3 Tables in the Apache Iceberg format.",
+          "zh": "AWS推出了一个全托管的集成预览版，可将数据从Amazon Aurora PostgreSQL持续复制到采用Apache Iceberg格式的Amazon S3 Tables中。"
+        },
+        "key_takeaways": {
+          "en": [
+            "The integration is currently available as a preview feature.",
+            "Data is continuously replicated from Amazon Aurora PostgreSQL to Amazon S3 Tables.",
+            "Replication uses the open Apache Iceberg format without requiring custom-built developer pipelines."
+          ],
+          "zh": [
+            "该集成目前作为预览功能提供。",
+            "数据从Amazon Aurora PostgreSQL持续复制到Amazon S3 Tables。",
+            "复制使用开放的Apache Iceberg格式，无需开发人员构建自定义数据管道。"
+          ]
+        },
+        "impact": {
+          "en": "By automating replication into open data lake formats like Apache Iceberg, this integration reduces the engineering overhead required for data engineering pipelines feeding AI and ML workloads.",
+          "zh": "通过自动化复制到像Apache Iceberg这样的开放数据湖格式，该集成减少了为AI和ML工作负载提供支持的数据工程管道所需的工程开销。"
+        },
+        "source": "InfoQ",
+        "link": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "PerfectTed is making AI everyone’s advantage",
+          "zh": "PerfectTed is making AI everyone’s advantage"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/business/customer-stories/perfectted"
+      },
+      {
+        "title": {
+          "en": "Can AI help build a healthier future?",
+          "zh": "Can AI help build a healthier future?"
+        },
+        "source": "Microsoft Research",
+        "link": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/"
+      },
+      {
+        "title": {
+          "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "zh": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      {
+        "title": {
+          "en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "zh": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+      },
+      {
+        "title": {
+          "en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "zh": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/allenai/molmo3-vllm"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/global-post-election-report",
+    "https://openai.com/business/customer-stories/perfectted",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "https://openai.com/index/the-judgement-bubble",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "https://huggingface.co/blog/smolswarm",
+    "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://latent.space/p/top-5-ai-dev-trends-2026/",
+    "https://latent.space/p/langchain-agents/",
+    "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+    "https://latent.space/p/dyno/",
+    "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://www.oneusefulthing.org/p/the-overhang",
+    "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+    "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+    "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+    "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+    "https://www.interconnects.ai/p/rsis-human-factors",
+    "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+    "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+    "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+    "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+    "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+    "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+    "https://www.404media.co/christmas-story-astronomical-objects-study/",
+    "https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/",
+    "https://www.404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday/",
+    "https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/",
+    "https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/",
+    "https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://mistral.ai/news/mistral-5/",
+    "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "https://defensesindepth.bio/mathocalypse-tracker/",
+    "https://support.google.com/mail/answer/17101213?hl=en",
+    "https://arxiv.org/abs/2612.25152",
+    "https://arxiv.org/abs/2612.25160",
+    "https://arxiv.org/abs/2612.25177",
+    "https://arxiv.org/abs/2612.25198",
+    "https://arxiv.org/abs/2612.25217",
+    "https://arxiv.org/abs/2612.25259",
+    "https://arxiv.org/abs/2612.25428",
+    "https://arxiv.org/abs/2612.25438",
+    "https://arxiv.org/abs/2612.25443",
+    "https://arxiv.org/abs/2612.25450"
+  ]
+}
