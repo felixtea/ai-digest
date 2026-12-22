@@ -1,0 +1,193 @@
+{
+  "date_id": "2026-12-22",
+  "total_sources": 85,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "Cloudflare Data Confirms Bots Outnumber Humans Online for the First Time",
+          "zh": "Cloudflare年度数据证实：网络机器人首次在数量上超过人类"
+        },
+        "tl_dr": {
+          "en": "Cloudflare's yearly review data confirms that bots have outnumbered humans on the internet for the first time.",
+          "zh": "Cloudflare的年度回顾数据显示，网络上的机器人数量首次超过了人类。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Cloudflare published its latest yearly review of global internet traffic.",
+            "Data confirms that bots now outnumber humans on the internet for the first time.",
+            "The finding is part of a yearly review compiled by global internet company Cloudflare."
+          ],
+          "zh": [
+            "Cloudflare发布了最新的全球互联网流量年度回顾。",
+            "数据证实，网络上的机器人数量首次超过了人类。",
+            "该发现来自全球互联网公司Cloudflare汇编的年度回顾报告。"
+          ]
+        },
+        "impact": {
+          "en": "Understanding the shift in web traffic composition between humans and automated bots is critical for managing internet infrastructure and security.",
+          "zh": "理解人类与自动化机器人之间网络流量构成的转变，对于管理互联网基础设施和安全性至关重要。"
+        },
+        "source": "MIT Tech Review (AI)",
+        "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+      },
+      {
+        "title": {
+          "en": "Google DeepMind Announces Gemini Live and Cyber Defense Updates",
+          "zh": "谷歌DeepMind宣布Gemini Live及网络防御更新"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind has introduced new developments including Gemini Live 1, Gemini Live Duplex 1, and Gemini Titanium for cyber defense.",
+          "zh": "谷歌DeepMind推出了包括Gemini Live 1、Gemini Live Duplex 1以及用于网络防御的Gemini Titanium在内的新进展。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1 to advance natural conversations.",
+            "Gemini Titanium was announced to advance frontier cyber defense capabilities.",
+            "Both initiatives represent the latest frontier developments from Google DeepMind."
+          ],
+          "zh": [
+            "谷歌DeepMind推出了Gemini Live 1和Gemini Live Duplex 1以推进自然对话。",
+            "发布了Gemini Titanium以推进前沿网络防御能力。",
+            "这两项举措代表了谷歌DeepMind最新的前沿发展。"
+          ]
+        },
+        "impact": {
+          "en": "These releases expand Google's conversational AI capabilities and security applications, providing foundational updates for enterprise and consumer deployment.",
+          "zh": "这些发布扩展了谷歌的对话式AI能力与安全应用，为企业和消费级部署提供了基础性更新。"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+          "zh": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient"
+        },
+        "source": "Microsoft Research",
+        "link": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
+      },
+      {
+        "title": {
+          "en": "Making data security an advantage in the AI era",
+          "zh": "Making data security an advantage in the AI era"
+        },
+        "source": "MIT Tech Review (AI)",
+        "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+      },
+      {
+        "title": {
+          "en": "How Gemini 4 is helping scientists accelerate their research",
+          "zh": "How Gemini 4 is helping scientists accelerate their research"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+      },
+      {
+        "title": {
+          "en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "zh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      },
+      {
+        "title": {
+          "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "zh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/voyager",
+    "https://openai.com/index/gpt-ada-physics",
+    "https://openai.com/index/next-generation-game-development",
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+    "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+    "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+    "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "https://latent.space/p/yc-ai/",
+    "https://latent.space/p/ainews-gpt-live-1-2/",
+    "https://latent.space/p/databricks-unity-ontology/",
+    "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+    "https://www.interconnects.ai/p/rsis-human-factors",
+    "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+    "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+    "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
+    "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
+    "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+    "https://www.404media.co/behind-the-blog-internet-road-rage/",
+    "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
+    "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "https://kevinnbass.github.io/anthropic-network-money-congress/",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  ]
+}
