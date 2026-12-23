@@ -1,0 +1,226 @@
+{
+  "date_id": "2026-12-23",
+  "total_sources": 90,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "Hugging Face Releases Granite Switch 4.1.2",
+          "zh": "Hugging Face 发布 Granite Switch 4.1.2"
+        },
+        "tl_dr": {
+          "en": "Hugging Face has published the Granite Switch 4.1.2 update, designed to augment frontier models.",
+          "zh": "Hugging Face 发布了旨在增强前沿模型的 Granite Switch 4.1.2 更新。"
+        },
+        "key_takeaways": {
+          "en": [
+            "The update is titled Granite Switch 4.1.2.",
+            "It focuses on augmenting frontier models with Granite Switch.",
+            "The release details were published on the Hugging Face blog."
+          ],
+          "zh": [
+            "该更新命名为 Granite Switch 4.1.2。",
+            "其重点在于使用 Granite Switch 增强前沿模型。",
+            "发布详情已在 Hugging Face 博客上公布。"
+          ]
+        },
+        "impact": {
+          "en": "Model augmentation updates like Granite Switch 4.1.2 provide practitioners with new options for combining and deploying open weights models.",
+          "zh": "像 Granite Switch 4.1.2 这样的模型增强更新为从业者组合和部署开源权重模型提供了新的选择。"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+      },
+      {
+        "title": {
+          "en": "Microsoft Introduces TokenEconomizer to Reduce AI Coding Agent Costs",
+          "zh": "微软推出 TokenEconomizer 以降低 AI 编程代理的成本"
+        },
+        "tl_dr": {
+          "en": "Microsoft Research has released TokenEconomizer, an open-source plugin designed to help AI coding agents learn from past sessions to reduce token consumption.",
+          "zh": "微软研究院发布了 TokenEconomizer，这是一个旨在帮助 AI 编程代理从过往会话中学习以减少 Token 消耗的开源插件。"
+        },
+        "key_takeaways": {
+          "en": [
+            "TokenEconomizer is an open-source plugin developed by Microsoft Research.",
+            "The tool allows AI coding agents to build on past sessions to cut costs.",
+            "It maintains task success while making computation more efficient."
+          ],
+          "zh": [
+            "TokenEconomizer 是由微软研究院开发的开源插件。",
+            "该工具允许 AI 编程代理利用过往会话经验来降低成本。",
+            "它在保持任务成功率的同时提高了计算效率。"
+          ]
+        },
+        "impact": {
+          "en": "Improving computational efficiency in AI coding agents helps lower operational expenses while addressing redundant learning across sessions.",
+          "zh": "提高 AI 编程代理的计算效率有助于降低运营成本，同时解决跨会话的重复学习问题。"
+        },
+        "source": "Microsoft Research",
+        "link": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
+      },
+      {
+        "title": {
+          "en": "Cloudflare Data Confirms Bots Outnumber Humans Online",
+          "zh": "Cloudflare数据证实网络机器人数量首次超过人类"
+        },
+        "tl_dr": {
+          "en": "Cloudflare's latest yearly review reveals that bots now outnumber humans on the internet for the first time.",
+          "zh": "Cloudflare最新的年度回顾报告显示，网络上的机器人数量首次超过了人类。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Bots now outnumber humans on the internet for the first time.",
+            "The finding is part of the latest yearly review published by Cloudflare.",
+            "The report acts as a yearly review for global internet activity."
+          ],
+          "zh": [
+            "网络机器人数量首次超过人类。",
+            "该发现来自Cloudflare发布的最新年度回顾报告。",
+            "该报告总结并回顾了全球互联网活动。"
+          ]
+        },
+        "impact": {
+          "en": "This shift highlights the increasing dominance of automated traffic on the web, altering how platforms analyze internet usage and security.",
+          "zh": "这一转变凸显了自动化流量在网络上日益主导的地位，改变了各大平台分析互联网使用和安全的方式。"
+        },
+        "source": "MIT Tech Review (AI)",
+        "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "Opening an OpenAI Office in Canada",
+          "zh": "Opening an OpenAI Office in Canada"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/opening-an-openai-office-in-canada"
+      },
+      {
+        "title": {
+          "en": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
+          "zh": "Dog and Human Behavior Come From the Same Genes, Scientists Discover"
+        },
+        "source": "404 Media",
+        "link": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/"
+      },
+      {
+        "title": {
+          "en": "Bringing real-time security oversight to AI agents",
+          "zh": "Bringing real-time security oversight to AI agents"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      },
+      {
+        "title": {
+          "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "zh": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      {
+        "title": {
+          "en": "Lyria 4: Evolving music generation into co-production",
+          "zh": "Lyria 4: Evolving music generation into co-production"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://openai.com/index/openai-safety-cases-update",
+    "https://openai.com/index/opening-an-openai-office-in-canada",
+    "https://openai.com/index/voyager",
+    "https://openai.com/index/gpt-ada-physics",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "https://latent.space/p/yc-ai/",
+    "https://latent.space/p/ainews-gpt-live-1-2/",
+    "https://latent.space/p/databricks-unity-ontology/",
+    "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+    "https://www.interconnects.ai/p/rsis-human-factors",
+    "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+    "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+    "https://www.404media.co/stop-talking-to-me-with-ai/",
+    "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+    "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
+    "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
+    "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+    "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "https://news.ycombinator.com/item?id=51008888",
+    "https://mistral.ai/news/mistral-discovery/",
+    "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "https://news.ycombinator.com/item?id=51016411",
+    "https://arxiv.org/abs/2612.31364",
+    "https://arxiv.org/abs/2612.31382",
+    "https://arxiv.org/abs/2612.31455",
+    "https://arxiv.org/abs/2612.31466",
+    "https://arxiv.org/abs/2612.31511",
+    "https://arxiv.org/abs/2612.31549",
+    "https://arxiv.org/abs/2612.31572",
+    "https://arxiv.org/abs/2612.31590",
+    "https://arxiv.org/abs/2612.31614",
+    "https://arxiv.org/abs/2612.31619"
+  ]
+}
