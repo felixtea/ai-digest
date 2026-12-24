@@ -1,0 +1,188 @@
+{
+  "date_id": "2026-12-24",
+  "total_sources": 80,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "Granite Switch 4.1.2 Released for Frontier Model Augmentation",
+          "zh": "Granite Switch 4.1.2 发布，用于增强前沿模型"
+        },
+        "tl_dr": {
+          "en": "IBM has released Granite Switch 4.1.2 on Hugging Face to augment frontier models.",
+          "zh": "IBM 已在 Hugging Face 上发布 Granite Switch 4.1.2，用于增强前沿模型。"
+        },
+        "key_takeaways": {
+          "en": [
+            "The release is designated as version 4.1.2.",
+            "It is hosted on Hugging Face under the IBM Granite blog.",
+            "The tool is designed for augmenting frontier models."
+          ],
+          "zh": [
+            "此次发布的版本号为 4.1.2。",
+            "该模型托管在 Hugging Face 的 IBM Granite 博客下。",
+            "该工具专为增强前沿模型而设计。"
+          ]
+        },
+        "impact": {
+          "en": "Model switching and augmentation tools provide developers with new options to integrate and scale open-source architectures in production environments.",
+          "zh": "模型切换和增强工具为开发人员提供了在生产环境中集成和扩展开源架构的新选择。"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+      },
+      {
+        "title": {
+          "en": "Google DeepMind Announces Lyria 4 for Music Co-Production",
+          "zh": "谷歌深度思维发布 Lyria 4 以推进音乐共同创作"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind has introduced Lyria 4, an advanced music generation model designed to evolve the process into co-production.",
+          "zh": "谷歌深度思维推出了 Lyria 4，这是一个旨在将音乐生成过程演进为共同创作的先进音乐生成模型。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Lyria 4 is developed by Google DeepMind.",
+            "The model focuses on evolving music generation into co-production.",
+            "It represents an advancement in AI-driven audio and music creation technologies."
+          ],
+          "zh": [
+            "Lyria 4 由谷歌深度思维开发。",
+            "该模型专注于将音乐生成演进为共同创作。",
+            "它代表了人工智能驱动的音频与音乐创作技术的进步。"
+          ]
+        },
+        "impact": {
+          "en": "The release of Lyria 4 marks a technical shift toward collaborative human-AI music production workflows, moving beyond simple automated generation.",
+          "zh": "Lyria 4 的发布标志着技术向人类与人工智能协作的音乐制作工作流转变，超越了单纯的自动生成。"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "Animating worlds",
+          "zh": "Animating worlds"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/animating-worlds"
+      },
+      {
+        "title": {
+          "en": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+          "zh": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient"
+        },
+        "source": "Microsoft Research",
+        "link": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
+      },
+      {
+        "title": {
+          "en": "Opening an OpenAI Office in Canada",
+          "zh": "Opening an OpenAI Office in Canada"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/opening-an-openai-office-in-canada"
+      },
+      {
+        "title": {
+          "en": "How Gemini 4 is helping scientists accelerate their research",
+          "zh": "How Gemini 4 is helping scientists accelerate their research"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+      },
+      {
+        "title": {
+          "en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "zh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/animating-worlds",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://openai.com/index/openai-safety-cases-update",
+    "https://openai.com/index/opening-an-openai-office-in-canada",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://latent.space/p/openai-agentic-modes/",
+    "https://latent.space/p/ainews-openhands-micro1/",
+    "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "https://latent.space/p/yc-ai/",
+    "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+    "https://www.interconnects.ai/p/rsis-human-factors",
+    "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+    "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "https://www.404media.co/beautiful-bird-photos-inside/",
+    "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
+    "https://www.404media.co/stop-talking-to-me-with-ai/",
+    "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+    "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
+    "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "https://eieio.games/shellvetica/",
+    "https://www.fastcompany.com/91648185/palmpilot-apps",
+    "https://micjm.com/blog/opus-5.6-most-condescending/"
+  ]
+}
