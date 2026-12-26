@@ -1,0 +1,193 @@
+{
+  "date_id": "2026-12-26",
+  "total_sources": 85,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "OpenAI Details Safety Case Framework for Training Runs",
+          "zh": "OpenAI详细介绍用于训练运行的安全案例框架"
+        },
+        "tl_dr": {
+          "en": "OpenAI published an update detailing how safety cases are utilized by teams to evaluate alignment, containment, and monitoring in order to determine when training runs should begin or pause.",
+          "zh": "OpenAI发布了一项更新，详细说明了各团队如何利用安全案例来评估对齐、遏制和监控，以决定何时开始或暂停训练运行。"
+        },
+        "key_takeaways": {
+          "en": [
+            "OpenAI employs safety cases to decide whether to start or pause a training run.",
+            "Teams assess specific factors including alignment, containment, and monitoring.",
+            "The framework outlines structured methodologies for managing AI system development risks."
+          ],
+          "zh": [
+            "OpenAI采用安全案例来决定是开始还是暂停训练运行。",
+            "各团队会评估包括对齐、遏制和监控在内的特定因素。",
+            "该框架概述了用于管理人工智能系统开发风险的结构化方法。"
+          ]
+        },
+        "impact": {
+          "en": "Formalized safety cases provide a structured methodology for tracking and deciding on threshold interventions during frontier model development.",
+          "zh": "形式化的安全案例为前沿模型开发过程中的阈值干预跟踪和决策提供了一种结构化方法。"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/openai-safety-cases-update"
+      },
+      {
+        "title": {
+          "en": "Microsoft and Databricks Detail Efficiency Gains and Scaling Strategies for AI Coding Agents",
+          "zh": "微软与Databricks披露AI编码代理的效率提升与扩展策略"
+        },
+        "tl_dr": {
+          "en": "Microsoft Research introduced TokenEconomizer to reduce agent token waste, while Databricks engineers reported a 30 percent average cost savings from smart routing in a multi-agent software factory.",
+          "zh": "微软研究院推出了TokenEconomizer以减少代理的Token浪费，同时Databricks工程师报告通过智能路由在多代理软件工厂中实现了约30%的平均成本节约。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Microsoft Research released TokenEconomizer, an open-source plugin designed to build on past sessions and reduce token costs while maintaining task success.",
+            "Databricks engineers described a software factory architecture where a lead agent coordinates role-based coding agents via a shared ticket board.",
+            "Databricks achieved approximately 30 percent average cost savings through smart routing, identifying codebase readiness as the primary bottleneck."
+          ],
+          "zh": [
+            "微软研究院发布了TokenEconomizer，这是一个开源插件，旨在利用过往会话来降低Token成本并保持任务成功率。",
+            "Databricks工程师描述了一种软件工厂架构，其中主代理通过共享工单看板协调基于角色的编码代理。",
+            "Databricks通过智能路由实现了约30%的平均成本节约，并将代码库就绪状态识别为主要瓶颈。"
+          ]
+        },
+        "impact": {
+          "en": "These developments highlight ongoing efforts across the industry to optimize resource consumption and scale multi-agent architectures for software engineering tasks.",
+          "zh": "这些进展突显了业界为优化资源消耗以及扩展软件工程任务的多代理架构所做出的持续努力。"
+        },
+        "source": "Microsoft Research and InfoQ",
+        "link": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "Animating worlds",
+          "zh": "Animating worlds"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/animating-worlds"
+      },
+      {
+        "title": {
+          "en": "Opening an OpenAI Office in Canada",
+          "zh": "Opening an OpenAI Office in Canada"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/opening-an-openai-office-in-canada"
+      },
+      {
+        "title": {
+          "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "zh": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      {
+        "title": {
+          "en": "Lyria 4: Evolving music generation into co-production",
+          "zh": "Lyria 4: Evolving music generation into co-production"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      },
+      {
+        "title": {
+          "en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "zh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/animating-worlds",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://openai.com/index/openai-safety-cases-update",
+    "https://openai.com/index/opening-an-openai-office-in-canada",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://latent.space/p/greptile/",
+    "https://latent.space/p/ainews-agent-oversight/",
+    "https://latent.space/p/openai-agentic-modes/",
+    "https://latent.space/p/ainews-openhands-micro1/",
+    "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+    "https://www.interconnects.ai/p/rsis-human-factors",
+    "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+    "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
+    "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
+    "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+    "https://www.404media.co/beautiful-bird-photos-inside/",
+    "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
+    "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://freenet.org/about/news/freenet-1-0/",
+    "https://news.ycombinator.com/item?id=51053147",
+    "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "https://docs.inference.coop/",
+    "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "https://arxiv.org/abs/2612.37768",
+    "https://arxiv.org/abs/2612.37838",
+    "https://arxiv.org/abs/2612.37840",
+    "https://arxiv.org/abs/2612.37875",
+    "https://arxiv.org/abs/2612.37879"
+  ]
+}
