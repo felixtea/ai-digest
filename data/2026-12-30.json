@@ -1,0 +1,188 @@
+{
+  "date_id": "2026-12-30",
+  "total_sources": 80,
+  "curated": {
+    "top_articles": [
+      {
+        "title": {
+          "en": "Microsoft Research Podcast Explores AI Applications in Medicine",
+          "zh": "微软研究院播客探讨人工智能在医学领域的应用"
+        },
+        "tl_dr": {
+          "en": "Microsoft Research leaders and physician-scientist Eric Topol discussed the current and future capabilities of artificial intelligence in medicine.",
+          "zh": "微软研究院负责人与医师兼科学家埃里克·托波尔讨论了人工智能在医学领域的当前与未来能力。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Microsoft Research lead Doug Burger participated in the discussion on AI in medicine.",
+            "Microsoft Principal Research Manager Ava Amini and Chief Scientific Officer Eric Horvitz joined the podcast.",
+            "Physician-scientist Eric Topol of Scripps Research contributed to exploring how AI enables advancements in medicine."
+          ],
+          "zh": [
+            "微软研究院负责人道格·伯格参与了关于人工智能在医学中应用的讨论。",
+            "微软首席研究经理阿瓦·阿米尼和首席科学官埃里克·霍维茨参加了该播客节目。",
+            "斯克里普斯研究所的医师兼科学家埃里克·托波尔共同探讨了人工智能如何推动医学发展。"
+          ]
+        },
+        "impact": {
+          "en": "Discussions involving key industry and academic researchers help define the technical trajectory and methodologies for implementing artificial intelligence in healthcare.",
+          "zh": "行业与学术界关键研究人员的讨论有助于明确在医疗保健中实施人工智能的技术轨迹与方法。"
+        },
+        "source": "Microsoft Research",
+        "link": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/"
+      },
+      {
+        "title": {
+          "en": "Google DeepMind Implements Dedicated Cryptanalysis Safeguards for Gemini",
+          "zh": "谷歌深度思维为双子座模型实施专用密码分析防护措施"
+        },
+        "tl_dr": {
+          "en": "Google DeepMind has introduced dedicated cryptanalysis safeguards specifically designed for the Gemini model.",
+          "zh": "谷歌深度思维已为双子座模型推出了专门设计的密码分析防护措施。"
+        },
+        "key_takeaways": {
+          "en": [
+            "Google DeepMind released dedicated cryptanalysis safeguards.",
+            "The security measures are implemented for the Gemini model.",
+            "The initiative focuses on securing cryptographic capabilities within AI systems."
+          ],
+          "zh": [
+            "谷歌深度思维发布了专用的密码分析防护措施。",
+            "该安全措施已在双子座模型中实施。",
+            "该举措专注于确保人工智能系统内部的密码学能力安全。"
+          ]
+        },
+        "impact": {
+          "en": "These safeguards address potential security risks associated with advanced AI models possessing cryptographic capabilities, marking a structured approach to model misuse prevention.",
+          "zh": "这些防护措施解决了具备密码学能力的高级人工智能模型所带来的潜在安全风险，标志着在防止模型滥用方面迈出了结构化的一步。"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      }
+    ],
+    "honorable_mentions": [
+      {
+        "title": {
+          "en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "zh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/chatgpt-financial-services-updates"
+      },
+      {
+        "title": {
+          "en": "Opening an OpenAI Office in Canada",
+          "zh": "Opening an OpenAI Office in Canada"
+        },
+        "source": "OpenAI News",
+        "link": "https://openai.com/index/opening-an-openai-office-in-canada"
+      },
+      {
+        "title": {
+          "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "zh": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      {
+        "title": {
+          "en": "Lyria 4: Evolving music generation into co-production",
+          "zh": "Lyria 4: Evolving music generation into co-production"
+        },
+        "source": "Google DeepMind",
+        "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      },
+      {
+        "title": {
+          "en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "zh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+        },
+        "source": "Hugging Face",
+        "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      }
+    ]
+  },
+  "raw_links": [
+    "https://openai.com/index/animating-worlds",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://openai.com/index/openai-safety-cases-update",
+    "https://openai.com/index/opening-an-openai-office-in-canada",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+    "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+    "https://latent.space/p/dailygram/",
+    "https://latent.space/p/ainews-declaude/",
+    "https://latent.space/p/ai-media-2026/",
+    "https://latent.space/p/goodfire-2/",
+    "https://latent.space/p/greptile/",
+    "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+    "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+    "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+    "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+    "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+    "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+    "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+    "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+    "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "https://www.404media.co/sure-looks-like-insider-trading/",
+    "https://www.404media.co/how-we-made-a-riso-printed-zine/",
+    "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/",
+    "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
+    "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
+    "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "https://news.ycombinator.com/item?id=51109767",
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+  ]
+}
